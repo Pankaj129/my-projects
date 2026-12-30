@@ -28,11 +28,14 @@ public class Tutorial extends BaseEntity {
 
 	@Column(name = "tutorial_name")
 	private String tutorialName;
+	
 	@Column(name = "publish_date")
 	@DateTimeFormat(pattern = "yyyy-MM-dd")
 	private LocalDate publishDate;
+	
 	@Column(name = "total_visits")
 	private int visits;
+	
 	@Column(length = 400)
 	private String content;
 	

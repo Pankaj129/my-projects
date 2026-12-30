@@ -21,3 +21,6 @@ List<Integer> list = Arrays.asList("123", "abc", "xyz789", "87");
 
 30 Convert a list of strings to uppercase. || Most Asked
 List<Integer> list = Arrays.asList("abc", "ghi", "xyz");
+
+31 Calculate the average of all the numbers. || Most Asked
+List<Integer> list = Arrays.asList(1,2,3,4,5,9, 6, 8, 7);
