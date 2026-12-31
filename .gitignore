@@ -1,6 +1,8 @@
 # Compiled class files
 *.class
 
+**/classes/**
+
 # Log files
 *.log
 
