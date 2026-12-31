@@ -70,3 +70,5 @@ ehthumbs.db
 
 # Git files
 .git/
+/SpringMVC/SpingMVC_using_SpringBoot/*.factorypath
+/SpringMVC/SpingMVC_using_SpringBoot/*.md
