@@ -1,13 +1,13 @@
 package thecuriouscoder;
 
 import java.util.Arrays;
-import java.util.List;
 
 public class PracticeClass {
 
     public static void main(String[] args) {
-        List<Integer> list = Arrays.asList(10, 20, 30, 40, 50);
-        List<Integer> integerList = list.stream().skip(1).limit(2).toList();
-        integerList.stream().forEach(System.out::println);
+        int[] candies = new int[]{2, 3, 5, 1, 3};
+        int extraCandies = 3;
+        int asInt = Arrays.stream(candies).sorted().skip(candies.length - 1).findFirst().getAsInt();
+        Object[] result = Arrays.stream(candies).mapToObj(x->((x + extraCandies) >= asInt)).toArray();
     }
 }
